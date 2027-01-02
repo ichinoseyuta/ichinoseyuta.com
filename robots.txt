@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ichinoseyuta.com/sitemap.xml
